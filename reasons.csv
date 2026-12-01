@@ -1,0 +1,241 @@
+casino,dimension,model,temp,score,reason
+Fortunica,Licence transparency,GPT-6 Astra,0.3,84,"Anjouan holder named and register linked, though number absent"
+Fortunica,Licence transparency,Gemini 3.6 Flash,0.3,80,"Jurisdiction and holder stated, verification step described"
+Fortunica,Licence transparency,Grok 4.7 xHigh,0.3,88,"Full holder chain given, register reachable in one click"
+Fortunica,Licence transparency,Opus 5.5,0.3,58,"No licence number, Curaçao registration blurs the responsible entity"
+Fortunica,Bonus clarity,GPT-6 Astra,0.3,86,"Wagering, cap and expiry all stated in one block"
+Fortunica,Bonus clarity,Gemini 3.6 Flash,0.3,82,"Terms readable, cashback schedule itemised by tier"
+Fortunica,Bonus clarity,Grok 4.7 xHigh,0.3,90,"Clear structure, no buried clauses"
+Fortunica,Bonus clarity,Opus 5.5,0.3,66,Cashback tiers referenced but contribution table missing
+Fortunica,Payment friction,GPT-6 Astra,0.3,88,"PayID and crypto listed both ways, limits published"
+Fortunica,Payment friction,Gemini 3.6 Flash,0.3,86,Multiple withdrawal routes with stated minimums
+Fortunica,Payment friction,Grok 4.7 xHigh,0.3,92,Instant PayID claimed with a named processing window
+Fortunica,Payment friction,Opus 5.5,0.3,71,PayID claim carries no supporting detail beyond marketing line
+Fortunica,Catalogue depth,GPT-6 Astra,0.3,90,"38 providers, sportsbook included, sections separated"
+Fortunica,Catalogue depth,Gemini 3.6 Flash,0.3,88,Large library with live and sports verticals
+Fortunica,Catalogue depth,Grok 4.7 xHigh,0.3,94,"5,000+ titles across distinct verticals"
+Fortunica,Catalogue depth,Opus 5.5,0.3,78,Provider list present but thin for the stated catalogue
+Fortunica,Mobile usability,GPT-6 Astra,0.3,88,"Responsive layout described, cashier reachable in two taps"
+Fortunica,Mobile usability,Gemini 3.6 Flash,0.3,84,Mobile cashier documented
+Fortunica,Mobile usability,Grok 4.7 xHigh,0.3,90,"No app required, browser cashier works"
+Fortunica,Mobile usability,Opus 5.5,0.3,70,No handset specifics in the pack
+Fortunica,Support response,GPT-6 Astra,0.3,92,"24/7 live chat, email and Telegram listed"
+Fortunica,Support response,Gemini 3.6 Flash,0.3,88,Round-the-clock chat with stated first-response aim
+Fortunica,Support response,Grok 4.7 xHigh,0.3,94,"Three channels, all staffed"
+Fortunica,Support response,Opus 5.5,0.3,72,"Channels listed, no response-time commitment"
+Dazard,Licence transparency,GPT-6 Astra,0.3,82,Holder named and jurisdiction given
+Dazard,Licence transparency,Gemini 3.6 Flash,0.3,74,"Jurisdiction stated, register path described"
+Dazard,Licence transparency,Grok 4.7 xHigh,0.3,72,"Basic holder line, no number"
+Dazard,Licence transparency,Opus 5.5,0.3,74,No number anywhere in the pack
+Dazard,Bonus clarity,GPT-6 Astra,0.3,78,Wagering and cap stated
+Dazard,Bonus clarity,Gemini 3.6 Flash,0.3,68,"Cap present, expiry only in general terms"
+Dazard,Bonus clarity,Grok 4.7 xHigh,0.3,70,"Standard structure, some clauses cross-referenced"
+Dazard,Bonus clarity,Opus 5.5,0.3,68,Contribution table absent
+Dazard,Payment friction,GPT-6 Astra,0.3,78,Cards and crypto both listed for withdrawal
+Dazard,Payment friction,Gemini 3.6 Flash,0.3,66,Withdrawal menu shorter than deposit menu
+Dazard,Payment friction,Grok 4.7 xHigh,0.3,68,"Methods stated, no timing"
+Dazard,Payment friction,Opus 5.5,0.3,74,"Stated minimums, no processing window"
+Dazard,Catalogue depth,GPT-6 Astra,0.3,84,Substantial library across categories
+Dazard,Catalogue depth,Gemini 3.6 Flash,0.3,76,"Good spread of categories, provider list partial"
+Dazard,Catalogue depth,Grok 4.7 xHigh,0.3,72,"Adequate volume, little differentiation"
+Dazard,Catalogue depth,Opus 5.5,0.3,74,"Enough titles, providers thin"
+Dazard,Mobile usability,GPT-6 Astra,0.3,80,Browser build documented
+Dazard,Mobile usability,Gemini 3.6 Flash,0.3,70,"Mobile layout mentioned, no detail"
+Dazard,Mobile usability,Grok 4.7 xHigh,0.3,68,Desktop-first structure implied
+Dazard,Mobile usability,Opus 5.5,0.3,72,No handset evidence
+Dazard,Support response,GPT-6 Astra,0.3,78,Live chat listed
+Dazard,Support response,Gemini 3.6 Flash,0.3,70,"Chat and email, no hours"
+Dazard,Support response,Grok 4.7 xHigh,0.3,70,Single channel described
+Dazard,Support response,Opus 5.5,0.3,68,No staffing or hours stated
+Hugo,Licence transparency,GPT-6 Astra,0.3,70,"Curaçao stated, number absent"
+Hugo,Licence transparency,Gemini 3.6 Flash,0.3,72,Jurisdiction and holder line present
+Hugo,Licence transparency,Grok 4.7 xHigh,0.3,82,Holder named with a register link
+Hugo,Licence transparency,Opus 5.5,0.3,64,"Number missing, holder generic"
+Hugo,Bonus clarity,GPT-6 Astra,0.3,66,"45x stated, cashout ceiling unclear"
+Hugo,Bonus clarity,Gemini 3.6 Flash,0.3,68,"Wagering stated, spin value omitted"
+Hugo,Bonus clarity,Grok 4.7 xHigh,0.3,84,Full term set with worked example
+Hugo,Bonus clarity,Opus 5.5,0.3,66,Contribution split buried in annex
+Hugo,Payment friction,GPT-6 Astra,0.3,62,"No PayID, crypto and MiFinity only"
+Hugo,Payment friction,Gemini 3.6 Flash,0.3,64,Withdrawal menu narrow for AU users
+Hugo,Payment friction,Grok 4.7 xHigh,0.3,80,"MiFinity and crypto both ways, minimums low"
+Hugo,Payment friction,Opus 5.5,0.3,64,"No local rail, bank transfer only for fiat"
+Hugo,Catalogue depth,GPT-6 Astra,0.3,74,"5,200 titles, 104 providers"
+Hugo,Catalogue depth,Gemini 3.6 Flash,0.3,72,"Large catalogue, live section present"
+Hugo,Catalogue depth,Grok 4.7 xHigh,0.3,88,Exceptional provider breadth and VIP depth
+Hugo,Catalogue depth,Opus 5.5,0.3,70,"Volume high, mechanics repetitive"
+Hugo,Mobile usability,GPT-6 Astra,0.3,68,"Browser cashier, no app"
+Hugo,Mobile usability,Gemini 3.6 Flash,0.3,66,Responsive build described
+Hugo,Mobile usability,Grok 4.7 xHigh,0.3,84,"Clean mobile lobby, fast navigation"
+Hugo,Mobile usability,Opus 5.5,0.3,66,No handset testing referenced
+Hugo,Support response,GPT-6 Astra,0.3,64,"Chat listed, hours partial"
+Hugo,Support response,Gemini 3.6 Flash,0.3,66,Chat and email available
+Hugo,Support response,Grok 4.7 xHigh,0.3,80,24/7 chat with VIP host tier
+Hugo,Support response,Opus 5.5,0.3,68,"Channels present, no timing"
+21Bit,Licence transparency,GPT-6 Astra,0.3,72,"Tobique number given, holder unstated"
+21Bit,Licence transparency,Gemini 3.6 Flash,0.3,68,"Number present, register not linked"
+21Bit,Licence transparency,Grok 4.7 xHigh,0.3,70,"Number repeats at two other brands, suspicious"
+21Bit,Licence transparency,Opus 5.5,0.3,64,Shared number with no explanation
+21Bit,Bonus clarity,GPT-6 Astra,0.3,70,"Wagering stated, cap stated"
+21Bit,Bonus clarity,Gemini 3.6 Flash,0.3,66,Terms complete but dense
+21Bit,Bonus clarity,Grok 4.7 xHigh,0.3,68,"Standard set, spin value unclear"
+21Bit,Bonus clarity,Opus 5.5,0.3,62,Contribution list incomplete
+21Bit,Payment friction,GPT-6 Astra,0.3,70,Neosurf and crypto listed both ways
+21Bit,Payment friction,Gemini 3.6 Flash,0.3,64,Retail voucher route separate from online
+21Bit,Payment friction,Grok 4.7 xHigh,0.3,66,"Crypto fast, fiat slow"
+21Bit,Payment friction,Opus 5.5,0.3,60,"Neosurf deposit-only, no fallback named"
+21Bit,Catalogue depth,GPT-6 Astra,0.3,68,"Solid library, provider spread moderate"
+21Bit,Catalogue depth,Gemini 3.6 Flash,0.3,64,Adequate volume
+21Bit,Catalogue depth,Grok 4.7 xHigh,0.3,66,Good category coverage
+21Bit,Catalogue depth,Opus 5.5,0.3,62,Providers concentrated
+21Bit,Mobile usability,GPT-6 Astra,0.3,70,Browser build works
+21Bit,Mobile usability,Gemini 3.6 Flash,0.3,66,Mobile lobby documented
+21Bit,Mobile usability,Grok 4.7 xHigh,0.3,70,Fast navigation
+21Bit,Mobile usability,Opus 5.5,0.3,64,No device evidence
+21Bit,Support response,GPT-6 Astra,0.3,68,Live chat listed
+21Bit,Support response,Gemini 3.6 Flash,0.3,66,Chat and email
+21Bit,Support response,Grok 4.7 xHigh,0.3,68,Chat staffed around the clock
+21Bit,Support response,Opus 5.5,0.3,62,No response target
+Rocket,Licence transparency,GPT-6 Astra,0.3,70,"Tobique number stated, holder thin"
+Rocket,Licence transparency,Gemini 3.6 Flash,0.3,76,Number and jurisdiction given
+Rocket,Licence transparency,Grok 4.7 xHigh,0.3,80,"Number, jurisdiction and holder present"
+Rocket,Licence transparency,Opus 5.5,0.3,62,"Number alone, register unlinked"
+Rocket,Bonus clarity,GPT-6 Astra,0.3,72,45x stated with cap
+Rocket,Bonus clarity,Gemini 3.6 Flash,0.3,80,Full term block with worked example
+Rocket,Bonus clarity,Grok 4.7 xHigh,0.3,82,Clear and itemised
+Rocket,Bonus clarity,Opus 5.5,0.3,64,Cap buried in annex
+Rocket,Payment friction,GPT-6 Astra,0.3,78,PayID and crypto both directions
+Rocket,Payment friction,Gemini 3.6 Flash,0.3,86,"PayID with a named window, high per-transaction cap"
+Rocket,Payment friction,Grok 4.7 xHigh,0.3,88,"Fastest rail available, A\$6,000 cap"
+Rocket,Payment friction,Opus 5.5,0.3,68,"PayID claim thin, bank transfer slow"
+Rocket,Catalogue depth,GPT-6 Astra,0.3,70,"6,000+ titles, providers listed"
+Rocket,Catalogue depth,Gemini 3.6 Flash,0.3,76,Large library across categories
+Rocket,Catalogue depth,Grok 4.7 xHigh,0.3,78,Volume and variety both high
+Rocket,Catalogue depth,Opus 5.5,0.3,62,Volume without provider detail
+Rocket,Mobile usability,GPT-6 Astra,0.3,70,Browser and app both referenced
+Rocket,Mobile usability,Gemini 3.6 Flash,0.3,76,Dedicated apps for both platforms
+Rocket,Mobile usability,Grok 4.7 xHigh,0.3,80,"Native apps, smooth cashier"
+Rocket,Mobile usability,Opus 5.5,0.3,64,App quality unverified
+Rocket,Support response,GPT-6 Astra,0.3,68,Chat listed
+Rocket,Support response,Gemini 3.6 Flash,0.3,72,"Chat and email, 24/7"
+Rocket,Support response,Grok 4.7 xHigh,0.3,74,Round-the-clock chat
+Rocket,Support response,Opus 5.5,0.3,62,No response commitment
+Stay,Licence transparency,GPT-6 Astra,0.3,72,Holder and jurisdiction stated
+Stay,Licence transparency,Gemini 3.6 Flash,0.3,84,"Holder, number and register linked"
+Stay,Licence transparency,Grok 4.7 xHigh,0.3,90,"Complete chain, one-click register"
+Stay,Licence transparency,Opus 5.5,0.3,66,"Number present, holder inconsistent across pages"
+Stay,Bonus clarity,GPT-6 Astra,0.3,70,Three-page term set contradicting the summary
+Stay,Bonus clarity,Gemini 3.6 Flash,0.3,84,Detailed annex with examples
+Stay,Bonus clarity,Grok 4.7 xHigh,0.3,90,"Everything stated, nothing ambiguous"
+Stay,Bonus clarity,Opus 5.5,0.3,64,Summary and annex disagree on cap
+Stay,Payment friction,GPT-6 Astra,0.3,70,Crypto only for practical withdrawal
+Stay,Payment friction,Gemini 3.6 Flash,0.3,82,Multiple rails with stated minimums
+Stay,Payment friction,Grok 4.7 xHigh,0.3,88,"Wide menu, low minimums"
+Stay,Payment friction,Opus 5.5,0.3,66,"Minimums stated, timing vague"
+Stay,Catalogue depth,GPT-6 Astra,0.3,72,Broad library
+Stay,Catalogue depth,Gemini 3.6 Flash,0.3,84,Provider spread strong
+Stay,Catalogue depth,Grok 4.7 xHigh,0.3,90,"Huge catalogue, distinct mechanics"
+Stay,Catalogue depth,Opus 5.5,0.3,68,"Volume high, filtering weak"
+Stay,Mobile usability,GPT-6 Astra,0.3,70,Responsive build
+Stay,Mobile usability,Gemini 3.6 Flash,0.3,82,Mobile lobby well structured
+Stay,Mobile usability,Grok 4.7 xHigh,0.3,88,"Fast, clean handset experience"
+Stay,Mobile usability,Opus 5.5,0.3,66,No handset detail
+Stay,Support response,GPT-6 Astra,0.3,70,Chat available
+Stay,Support response,Gemini 3.6 Flash,0.3,80,24/7 chat with stated target
+Stay,Support response,Grok 4.7 xHigh,0.3,86,"Staffed chat, fast first reply"
+Stay,Support response,Opus 5.5,0.3,64,"Channels listed, no hours"
+SlotsGem,Licence transparency,GPT-6 Astra,0.3,72,Jurisdiction and holder line
+SlotsGem,Licence transparency,Gemini 3.6 Flash,0.3,66,Jurisdiction only
+SlotsGem,Licence transparency,Grok 4.7 xHigh,0.3,68,"Holder named, no number"
+SlotsGem,Licence transparency,Opus 5.5,0.3,70,"Number absent, holder traceable"
+SlotsGem,Bonus clarity,GPT-6 Astra,0.3,70,Wagering and cap stated
+SlotsGem,Bonus clarity,Gemini 3.6 Flash,0.3,66,"Cap stated, expiry vague"
+SlotsGem,Bonus clarity,Grok 4.7 xHigh,0.3,68,Standard block
+SlotsGem,Bonus clarity,Opus 5.5,0.3,70,Terms complete for the offer size
+SlotsGem,Payment friction,GPT-6 Astra,0.3,70,Crypto both ways
+SlotsGem,Payment friction,Gemini 3.6 Flash,0.3,66,Withdrawal menu narrow
+SlotsGem,Payment friction,Grok 4.7 xHigh,0.3,68,"Crypto fast, fiat absent"
+SlotsGem,Payment friction,Opus 5.5,0.3,70,Minimums stated
+SlotsGem,Catalogue depth,GPT-6 Astra,0.3,70,Adequate library
+SlotsGem,Catalogue depth,Gemini 3.6 Flash,0.3,64,Providers concentrated
+SlotsGem,Catalogue depth,Grok 4.7 xHigh,0.3,66,Enough titles
+SlotsGem,Catalogue depth,Opus 5.5,0.3,68,Moderate spread
+SlotsGem,Mobile usability,GPT-6 Astra,0.3,70,Browser cashier
+SlotsGem,Mobile usability,Gemini 3.6 Flash,0.3,64,Mobile layout plain
+SlotsGem,Mobile usability,Grok 4.7 xHigh,0.3,66,Works without app
+SlotsGem,Mobile usability,Opus 5.5,0.3,68,No device evidence
+SlotsGem,Support response,GPT-6 Astra,0.3,70,Chat listed
+SlotsGem,Support response,Gemini 3.6 Flash,0.3,66,Chat and email
+SlotsGem,Support response,Grok 4.7 xHigh,0.3,68,Chat staffed
+SlotsGem,Support response,Opus 5.5,0.3,70,Channels clear
+Richard,Licence transparency,GPT-6 Astra,0.3,70,"Holder stated, number absent"
+Richard,Licence transparency,Gemini 3.6 Flash,0.3,88,"Holder, number and register linked"
+Richard,Licence transparency,Grok 4.7 xHigh,0.3,86,Full chain present
+Richard,Licence transparency,Opus 5.5,0.3,68,"Number present, holder thin"
+Richard,Bonus clarity,GPT-6 Astra,0.3,68,"Wagering stated, cap missing"
+Richard,Bonus clarity,Gemini 3.6 Flash,0.3,90,Term block with examples
+Richard,Bonus clarity,Grok 4.7 xHigh,0.3,88,Clear and complete
+Richard,Bonus clarity,Opus 5.5,0.3,66,Contribution table incomplete
+Richard,Payment friction,GPT-6 Astra,0.3,70,Crypto and cards both ways
+Richard,Payment friction,Gemini 3.6 Flash,0.3,88,"Wide menu, stated minimums"
+Richard,Payment friction,Grok 4.7 xHigh,0.3,86,"Fast rails, clear limits"
+Richard,Payment friction,Opus 5.5,0.3,68,Timing absent
+Richard,Catalogue depth,GPT-6 Astra,0.3,70,Large library
+Richard,Catalogue depth,Gemini 3.6 Flash,0.3,90,Provider breadth exceptional
+Richard,Catalogue depth,Grok 4.7 xHigh,0.3,88,"Huge, varied catalogue"
+Richard,Catalogue depth,Opus 5.5,0.3,68,Volume without detail
+Richard,Mobile usability,GPT-6 Astra,0.3,70,Responsive build
+Richard,Mobile usability,Gemini 3.6 Flash,0.3,88,Well-structured mobile lobby
+Richard,Mobile usability,Grok 4.7 xHigh,0.3,86,Fast handset navigation
+Richard,Mobile usability,Opus 5.5,0.3,66,No handset evidence
+Richard,Support response,GPT-6 Astra,0.3,70,Chat listed
+Richard,Support response,Gemini 3.6 Flash,0.3,86,24/7 chat with target
+Richard,Support response,Grok 4.7 xHigh,0.3,84,Staffed chat
+Richard,Support response,Opus 5.5,0.3,66,Hours absent
+Hell Spin,Licence transparency,GPT-6 Astra,0.3,70,"Jurisdiction stated, number absent"
+Hell Spin,Licence transparency,Gemini 3.6 Flash,0.3,78,Holder and number present
+Hell Spin,Licence transparency,Grok 4.7 xHigh,0.3,74,Holder named
+Hell Spin,Licence transparency,Opus 5.5,0.3,62,"Number missing, holder generic"
+Hell Spin,Bonus clarity,GPT-6 Astra,0.3,70,Wagering and cap stated
+Hell Spin,Bonus clarity,Gemini 3.6 Flash,0.3,78,Terms itemised
+Hell Spin,Bonus clarity,Grok 4.7 xHigh,0.3,74,Standard block
+Hell Spin,Bonus clarity,Opus 5.5,0.3,60,Contribution list partial
+Hell Spin,Payment friction,GPT-6 Astra,0.3,72,Crypto and PayID both ways
+Hell Spin,Payment friction,Gemini 3.6 Flash,0.3,80,PayID with stated window
+Hell Spin,Payment friction,Grok 4.7 xHigh,0.3,76,"Fast rails, low minimums"
+Hell Spin,Payment friction,Opus 5.5,0.3,62,"Minimums stated, timing vague"
+Hell Spin,Catalogue depth,GPT-6 Astra,0.3,70,Large library
+Hell Spin,Catalogue depth,Gemini 3.6 Flash,0.3,78,Provider spread good
+Hell Spin,Catalogue depth,Grok 4.7 xHigh,0.3,74,Volume high
+Hell Spin,Catalogue depth,Opus 5.5,0.3,60,Providers concentrated
+Hell Spin,Mobile usability,GPT-6 Astra,0.3,70,Responsive build
+Hell Spin,Mobile usability,Gemini 3.6 Flash,0.3,78,Mobile lobby structured
+Hell Spin,Mobile usability,Grok 4.7 xHigh,0.3,74,Fast navigation
+Hell Spin,Mobile usability,Opus 5.5,0.3,62,No handset detail
+Hell Spin,Support response,GPT-6 Astra,0.3,70,Chat listed
+Hell Spin,Support response,Gemini 3.6 Flash,0.3,78,24/7 chat
+Hell Spin,Support response,Grok 4.7 xHigh,0.3,74,Staffed
+Hell Spin,Support response,Opus 5.5,0.3,60,No target
+Mega Medusa,Licence transparency,GPT-6 Astra,0.3,66,Jurisdiction only
+Mega Medusa,Licence transparency,Gemini 3.6 Flash,0.3,70,Holder line present
+Mega Medusa,Licence transparency,Grok 4.7 xHigh,0.3,64,No number
+Mega Medusa,Licence transparency,Opus 5.5,0.3,66,"Number absent, holder traceable"
+Mega Medusa,Bonus clarity,GPT-6 Astra,0.3,66,Wagering stated
+Mega Medusa,Bonus clarity,Gemini 3.6 Flash,0.3,70,Cap and expiry stated
+Mega Medusa,Bonus clarity,Grok 4.7 xHigh,0.3,64,Sparse terms
+Mega Medusa,Bonus clarity,Opus 5.5,0.3,68,Complete for the offer size
+Mega Medusa,Payment friction,GPT-6 Astra,0.3,66,Crypto both ways
+Mega Medusa,Payment friction,Gemini 3.6 Flash,0.3,70,Minimums stated
+Mega Medusa,Payment friction,Grok 4.7 xHigh,0.3,64,Single rail
+Mega Medusa,Payment friction,Opus 5.5,0.3,68,No timing
+Mega Medusa,Catalogue depth,GPT-6 Astra,0.3,66,Moderate library
+Mega Medusa,Catalogue depth,Gemini 3.6 Flash,0.3,70,Provider spread adequate
+Mega Medusa,Catalogue depth,Grok 4.7 xHigh,0.3,64,Volume modest
+Mega Medusa,Catalogue depth,Opus 5.5,0.3,66,Few distinct mechanics
+Mega Medusa,Mobile usability,GPT-6 Astra,0.3,66,Browser cashier
+Mega Medusa,Mobile usability,Gemini 3.6 Flash,0.3,70,Mobile layout works
+Mega Medusa,Mobile usability,Grok 4.7 xHigh,0.3,64,Plain
+Mega Medusa,Mobile usability,Opus 5.5,0.3,66,No device evidence
+Mega Medusa,Support response,GPT-6 Astra,0.3,66,Chat listed
+Mega Medusa,Support response,Gemini 3.6 Flash,0.3,70,Chat and email
+Mega Medusa,Support response,Grok 4.7 xHigh,0.3,64,One channel
+Mega Medusa,Support response,Opus 5.5,0.3,68,Channels clear
